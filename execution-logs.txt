@@ -1,0 +1,35 @@
+TASK 3: Infrastructure as Code (IaC) with Terraform
+Project: Docker Nginx Container
+Date: 16 December 2026
+
+1. TERRAFORM INIT
+Result: Successfully initialized Terraform and Docker provider.
+
+2. TERRAFORM PLAN
+Result: Plan: 2 to add, 0 to change, 0 to destroy.
+
+3. TERRAFORM APPLY
+Result: Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
+
+4. DOCKER VERIFICATION
+Container: terraform-nginx
+Image: nginx:alpine
+Port Mapping: 8085:80
+Result: Container created and verified.
+
+5. TERRAFORM STATE LIST
+Resources inspected:
+docker_container.nginx_container
+docker_image.nginx
+
+6. TERRAFORM STATE SHOW
+Result: Container resource inspected.
+
+7. TERRAFORM DESTROY
+Result: Infrastructure destroyed.
+Verification: terraform show reported an empty state.
+Docker verification: terraform-nginx absent from docker ps -a.
+
+OUTCOME:
+Successfully provisioned and destroyed a Docker container using Terraform.
+Learned Terraform initialization, planning, applying, state management and destruction.
